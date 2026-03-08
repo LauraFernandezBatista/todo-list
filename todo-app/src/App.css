@@ -1,0 +1,30 @@
+
+:root{
+  --bg:#0b0f1a; --surface:#0f172a; --muted:#8ea0c4; --text:#e8efff; --accent:#6ea8fe; --danger:#ff6b6b;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Arial;
+  background: radial-gradient(1200px 800px at 10% 10%, #0e1630 0%, var(--bg) 40%) no-repeat,
+              radial-gradient(900px 700px at 90% 20%, #0b1b33 0%, transparent 45%);
+  color:var(--text);}
+.page{min-height:100%; display:grid; place-items:center; padding:2rem;}
+.card{width:min(92vw, 420px); background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)) , var(--surface);
+  border:1px solid rgba(255,255,255,.07); border-radius:1.1rem; padding:1.25rem; box-shadow: 0 20px 60px rgba(0,0,0,.45); backdrop-filter: blur(4px);}
+h1{margin:.25rem 0 1rem; font-size:1.75rem; color:var(--accent)}
+.tabs{display:flex; gap:.5rem; background:#0b1226; border-radius:.8rem; padding:.35rem; margin-bottom:1rem; border:1px solid rgba(255,255,255,.06)}
+.tabs button{flex:1; padding:.65rem .4rem; border:none; border-radius:.6rem; background:transparent; color:#b7c7e7; font-weight:700; cursor:pointer; transition:.2s;}
+.tabs button.active{ background:linear-gradient(180deg, var(--accent), #3b82f6); color:#031125; }
+input[type="text"],input[type="email"],input[type="password"]{width:100%; padding:.8rem 1rem; border-radius:.7rem; border:1px solid #263659; background:#0d1530; color:var(--text); outline:none;}
+input:focus{ border-color: var(--accent); background:#0b1330 }
+.primary{ background: linear-gradient(180deg, var(--accent), #3b82f6); color:#031125; font-weight:800; border:none; padding:.8rem 1rem; border-radius:.7rem; cursor:pointer; }
+.secondary{ background:transparent; border:1px solid #2a3a61; color:var(--text); padding:.6rem .9rem; border-radius:.7rem; }
+.alert{ background:#2a1c22; color:#ffb3b3; border:1px solid #6b2b37; padding:.6rem .8rem; border-radius:.6rem; margin:.6rem 0 0 }
+.app-header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem }
+.app-main{ background:var(--surface); border:1px solid rgba(255,255,255,.07); border-radius:1rem; padding:1rem }
+.todo-form{ display:flex; gap:.6rem; margin-bottom:1rem }
+.todo-item{ display:flex; align-items:center; gap:.8rem; padding:.6rem .4rem; border-bottom:1px solid #172849;}
+.todo-item:last-child{ border-bottom:none }
+.todo-item .remove{ margin-left:auto; background:var(--danger); color:white; border:none; padding:.4rem .55rem; border-radius:.5rem; }
+.todo-item span{ cursor:pointer }
+.todo-item.done span{ text-decoration:line-through; opacity:.6 }
